@@ -11,6 +11,15 @@ services:
       - key: N8N_ENCRYPTION_KEY
         generateValue: true
 
+      - key: N8N_PORT
+        value: "5678"
+
+      - key: PORT
+        value: "5678"
+
+      - key: N8N_PROTOCOL
+        value: "https"
+
       - key: DB_TYPE
         value: postgresdb
 
